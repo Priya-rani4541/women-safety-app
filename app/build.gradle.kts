@@ -38,6 +38,14 @@ android {
     buildFeatures {
         compose = true
     }
+    androidResources {
+        noCompress += "tflite"
+    }
+    packaging {
+        jniLibs {
+            useLegacyPackaging = false
+        }
+    }
 }
 
 dependencies {
@@ -99,6 +107,7 @@ dependencies {
     //storage
     implementation("com.google.firebase:firebase-storage-ktx")
 
-
-
+    // 16 KB Page-Aligned TensorFlow Lite via Play Services (Zero native .so bloat in APK)
+    implementation("org.tensorflow:tensorflow-lite-api:2.16.1")
+    implementation("com.google.android.gms:play-services-tflite-java:16.4.0")
 }

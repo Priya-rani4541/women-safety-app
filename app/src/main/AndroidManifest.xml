@@ -30,16 +30,16 @@
         android:label="Women Safety"
         android:supportsRtl="true"
         android:theme="@style/Theme.WomenSafetyApp">
-        <activity
-            android:name=".utils.AudioRecorder"
-            android:exported="false"
-            android:label="@string/title_activity_audio_recorder"
-            android:theme="@style/Theme.WomenSafetyApp" />
-        <activity
-            android:name=".utils.ShakeDetector.kt"
-            android:exported="false"
-            android:label="@string/title_activity_shake_detector.kt"
-            android:theme="@style/Theme.WomenSafetyApp" />
+<!--        <activity-->
+<!--            android:name=".utils.AudioRecorder"-->
+<!--            android:exported="false"-->
+<!--            android:label="@string/title_activity_audio_recorder"-->
+<!--            android:theme="@style/Theme.WomenSafetyApp" />-->
+<!--        <activity-->
+<!--            android:name=".utils.ShakeDetector.kt"-->
+<!--            android:exported="false"-->
+<!--            android:label="@string/title_activity_shake_detector.kt"-->
+<!--            android:theme="@style/Theme.WomenSafetyApp" />-->
 
         <meta-data
             android:name="com.google.android.geo.API_KEY"
